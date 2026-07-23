@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Nuance | Decode Korean Culture & Nuance</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Discover the true meanings, literal translations, and deep cultural contexts of Korean idioms. Learn how to speak like a native and grasp K-nuance with real-life examples and speech synthesis.">
+    <meta name="keywords" content="Korean idioms, Learn Korean, K-culture, Korean context, K-Nuance, Korean expressions, Korean literal vs actual">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans KR', 'sans-serif'],
+                        heading: ['Outfit', 'Noto Sans KR', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#0b0f19',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Style Sheet for advanced effects -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 min-h-screen relative overflow-x-hidden">
+    
+    <!-- Glow Background Blobs -->
+    <div class="glow-blob glow-blob-1 w-72 h-72 sm:w-96 sm:h-96 top-10 left-10"></div>
+    <div class="glow-blob glow-blob-2 w-72 h-72 sm:w-96 sm:h-96 top-[40%] right-10"></div>
+    <div class="glow-blob glow-blob-3 w-64 h-64 sm:w-80 sm:h-80 bottom-10 left-[30%]"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        
+        <!-- HEADER -->
+        <header class="flex items-center justify-between border-b border-gray-200/60 dark:border-slate-800/80 pb-5 mb-10">
+            <!-- Logo area -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center text-white shadow-lg shadow-indigo-500/20">
+                    <i data-lucide="sparkles" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-tight text-gray-900 dark:text-white flex items-center gap-1.5 font-heading">
+                        K-Nuance
+                    </h1>
+                    <p class="text-[10px] text-gray-500 dark:text-slate-400 uppercase tracking-widest font-semibold">Decode Korean Culture & Nuance</p>
+                </div>
+            </div>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-2">
+                <!-- Share Project Info -->
+                <a href="https://github.com" target="_blank" class="hidden sm:flex items-center gap-2 px-3 py-1.5 text-xs font-semibold rounded-lg bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-slate-300 hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors">
+                    <i class="bi bi-github"></i> Docs
+                </a>
+                <!-- Dark / Light Theme Toggle -->
+                <button id="themeToggleBtn" class="p-2.5 rounded-xl bg-white dark:bg-slate-900 text-gray-700 dark:text-slate-300 border border-gray-200 dark:border-slate-800/80 hover:bg-gray-50 dark:hover:bg-slate-800/60 transition-colors shadow-sm" aria-label="Toggle Theme">
+                    <i id="themeIcon" class="bi bi-sun-fill text-lg"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- HERO SECTION -->
+        <section class="text-center max-w-3xl mx-auto mb-12 flex flex-col items-center">
+            <!-- Sad Papago Mascot Meme -->
+            <div class="relative mb-6 group cursor-pointer">
+                <!-- Drop/Tear Emojis -->
+                <span class="absolute -top-2.5 -left-3.5 text-2xl animate-bounce" style="animation-duration: 2.5s;">😢</span>
+                <span class="absolute -bottom-1 -right-2 text-2xl animate-pulse">💧</span>
+                <!-- Greyscale & Tilted Parrot Image in Neobrutalist box -->
+                <div class="w-24 h-24 rounded-2xl bg-white/90 dark:bg-slate-900/90 p-4 border-2 border-slate-950 dark:border-slate-800 shadow-[4px_4px_0px_0px_rgba(15,23,42,1)] dark:shadow-[4px_4px_0px_0px_rgba(99,102,241,0.3)] transform -rotate-[12deg] transition-all duration-300 hover:rotate-0 hover:scale-105 filter grayscale-[40%]">
+                    <img src="images/papago-logo.png" alt="Sad Papago Logo" class="w-full h-full object-contain filter brightness-95">
+                </div>
+            </div>
+
+            <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4 font-heading leading-tight">
+                Sorry Papago, <br class="sm:hidden">
+                <span class="text-gradient-primary">you can't decode this.</span>
+            </h2>
+            <p class="text-base sm:text-lg text-gray-600 dark:text-slate-400 max-w-xl mx-auto mb-8 leading-relaxed">
+                Don't just translate words. Get what Koreans <span class="text-indigo-500 dark:text-indigo-400 font-bold underline decoration-2 decoration-indigo-500/30">ACTUALLY</span> mean.
+            </p>
+
+            <!-- SEARCH BAR -->
+            <div class="max-w-2xl mx-auto relative search-glow rounded-2xl transition-all duration-300">
+                <div class="glass-panel glass-card rounded-2xl flex items-center px-4 py-3 shadow-md">
+                    <i class="bi bi-search text-gray-400 dark:text-slate-500 text-xl mr-3"></i>
+                    <input type="text" id="searchInput" placeholder="Search idioms, meanings, or tags... (Press '/' to focus)" 
+                           class="w-full bg-transparent border-0 outline-none text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-slate-500 font-medium text-base sm:text-lg">
+                    <button id="clearSearchBtn" class="hidden text-gray-400 dark:text-slate-500 hover:text-gray-600 dark:hover:text-slate-300 p-1.5 rounded-full hover:bg-gray-100 dark:hover:bg-slate-800 transition-colors" title="Clear search">
+                        <i class="bi bi-x-lg text-sm"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- RECOMMENDED TAGS -->
+            <div class="mt-5 flex flex-wrap justify-center items-center gap-2">
+                <span class="text-xs font-semibold text-gray-400 dark:text-slate-500 flex items-center gap-1">
+                    <i class="bi bi-lightning-charge-fill text-amber-500"></i> Try searching:
+                </span>
+                <div id="tagsContainer" class="flex flex-wrap justify-center gap-2">
+                    <!-- Dynamic tag chips -->
+                </div>
+            </div>
+        </section>
+
+        <!-- MAIN SECTION -->
+        <main class="border-t border-gray-200/60 dark:border-slate-800/80 pt-10">
+            <!-- Filters bar -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
+                <!-- Category Tabs -->
+                <div class="flex items-center gap-1 border-b border-gray-200 dark:border-slate-800/60 pb-px overflow-x-auto w-full sm:w-auto scrollbar-none">
+                    <button data-category="all" class="category-tab px-4 py-2 text-sm font-bold border-b-2 border-indigo-500 text-indigo-600 dark:text-indigo-400 whitespace-nowrap transition-all">
+                        All Idioms
+                    </button>
+                    <button data-category="food" class="category-tab px-4 py-2 text-sm font-medium border-b-2 border-transparent text-gray-500 dark:text-slate-400 whitespace-nowrap transition-all hover:text-indigo-500">
+                        Food & Meals
+                    </button>
+                    <button data-category="social" class="category-tab px-4 py-2 text-sm font-medium border-b-2 border-transparent text-gray-500 dark:text-slate-400 whitespace-nowrap transition-all hover:text-indigo-500">
+                        Social & Character
+                    </button>
+                    <button data-category="actions" class="category-tab px-4 py-2 text-sm font-medium border-b-2 border-transparent text-gray-500 dark:text-slate-400 whitespace-nowrap transition-all hover:text-indigo-500">
+                        Attitude & Actions
+                    </button>
+                    <button data-category="body" class="category-tab px-4 py-2 text-sm font-medium border-b-2 border-transparent text-gray-500 dark:text-slate-400 whitespace-nowrap transition-all hover:text-indigo-500">
+                        Body & Health
+                    </button>
+                </div>
+
+                <!-- Result count -->
+                <span id="resultsCount" class="text-xs font-semibold text-gray-500 dark:text-slate-400 bg-gray-100 dark:bg-slate-800/60 border border-gray-200 dark:border-slate-800/40 rounded-full px-3 py-1 font-mono shrink-0 self-start sm:self-center">
+                    Showing 0 idioms
+                </span>
+            </div>
+
+            <!-- Idiom Cards Grid -->
+            <div id="idiomCardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Dynamically populated cards -->
+            </div>
+
+            <!-- No Results State -->
+            <div id="noResultsState" class="hidden py-20 text-center max-w-md mx-auto">
+                <div class="w-16 h-16 rounded-2xl bg-gray-100 dark:bg-slate-900 border border-gray-200 dark:border-slate-800 flex items-center justify-center mx-auto mb-4 text-gray-400 dark:text-slate-500">
+                    <i class="bi bi-search text-3xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-1">No matching idioms found</h3>
+                <p class="text-sm text-gray-500 dark:text-slate-400">
+                    Try checking spelling, searching in English meaning, or clicking one of the recommended tags above.
+                </p>
+            </div>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="mt-20 border-t border-gray-200/60 dark:border-slate-800/80 pt-8 pb-10 text-center text-xs text-gray-400 dark:text-slate-500">
+            <p class="mb-2">K-Nuance Prototype © 2026</p>
+            <p>Designed for cultural fluency. Unlock the nuance of Korean conversation.</p>
+        </footer>
+    </div>
+
+    <!-- DETAIL MODAL -->
+    <div id="idiomModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 backdrop-blur-md bg-slate-950/60 opacity-0 hidden transition-opacity duration-200">
+        <!-- Modal Card Container -->
+        <div class="modal-card w-full max-w-4xl glass-panel rounded-2xl shadow-2xl overflow-hidden border border-gray-200 dark:border-slate-800 flex flex-col max-h-[90vh] scale-95 opacity-0 modal-transition">
+            
+            <!-- Modal Banner/Image Area -->
+            <div id="modalImageArea" class="w-full h-56 sm:h-72 bg-slate-100 dark:bg-slate-950 border-b border-gray-250 dark:border-slate-800/80 overflow-hidden flex items-center justify-center relative">
+                <!-- Dynamically populated banner image or funny placeholder -->
+            </div>
+
+            <!-- Modal Header -->
+            <div class="px-6 py-5 border-b border-gray-200/60 dark:border-slate-800/80 flex items-start justify-between bg-slate-100/40 dark:bg-slate-900/30">
+                <div class="flex flex-col gap-1">
+                    <div>
+                        <span id="modalCategoryBadge" class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-indigo-500/10 text-indigo-500 dark:bg-indigo-400/10 dark:text-indigo-400">
+                            Food & Meals
+                        </span>
+                    </div>
+                    <h3 class="text-3xl font-extrabold text-gray-900 dark:text-white flex items-center gap-3 mt-1 font-heading">
+                        <span id="modalIdiom">국물이 시원하다</span>
+                        <!-- Pronunciation speaker -->
+                        <button id="modalListenBtn" class="flex items-center justify-center text-gray-400 hover:text-indigo-500 dark:hover:text-indigo-400 transition-colors p-1.5 rounded-lg bg-white dark:bg-slate-800 shadow-sm border border-gray-200 dark:border-slate-700/60" title="Listen Pronunciation">
+                            <i class="bi bi-volume-up-fill text-xl"></i>
+                        </button>
+                    </h3>
+                    <p id="modalPronunciation" class="text-sm font-mono text-gray-500 dark:text-slate-400">Guk-mul-i si-won-hada</p>
+                </div>
+                
+                <!-- Close Button -->
+                <button id="modalCloseBtn" class="p-2 text-gray-400 hover:text-gray-600 dark:hover:text-slate-300 hover:bg-gray-100 dark:hover:bg-slate-800 rounded-xl transition-colors border border-transparent hover:border-gray-200 dark:hover:border-slate-700" aria-label="Close modal">
+                    <i class="bi bi-x-lg text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Modal Content (Scrollable) -->
+            <div class="p-6 overflow-y-auto space-y-6 flex-1">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    
+                    <!-- Left Side: Meaning & Cultural Context -->
+                    <div class="space-y-5">
+                        <!-- Translation Compare Section -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- Literal Card -->
+                            <div class="p-4 rounded-xl border border-rose-500/20 bg-rose-500/5 dark:bg-rose-500/[0.02]">
+                                <span class="text-[10px] uppercase font-bold tracking-wider text-rose-500 flex items-center gap-1 mb-1">
+                                    <i class="bi bi-exclamation-circle-fill"></i> Literal Meaning ❌
+                                </span>
+                                <p id="modalLiteral" class="text-sm sm:text-base font-semibold text-gray-700 dark:text-slate-300 italic">“The soup is cool”</p>
+                            </div>
+                            
+                            <!-- Actual Card -->
+                            <div class="p-4 rounded-xl border border-emerald-500/20 bg-emerald-500/5 dark:bg-emerald-500/[0.02]">
+                                <span class="text-[10px] uppercase font-bold tracking-wider text-emerald-600 dark:text-emerald-400 flex items-center gap-1 mb-1">
+                                    <i class="bi bi-check-circle-fill"></i> Actual Meaning ⭕
+                                </span>
+                                <p id="modalActual" class="text-sm sm:text-base font-bold text-gray-900 dark:text-white">Refreshing & satisfying hot soup</p>
+                            </div>
+                        </div>
+
+                        <!-- Cultural Context -->
+                        <div class="p-5 rounded-xl bg-white dark:bg-slate-900/60 border border-gray-200/80 dark:border-slate-800/80">
+                            <h4 class="text-xs uppercase font-extrabold tracking-widest text-slate-400 dark:text-slate-500 mb-2.5 flex items-center gap-1.5">
+                                <i class="bi bi-globe2 text-indigo-500"></i> Cultural Context 💡
+                            </h4>
+                            <p id="modalContext" class="text-sm text-gray-600 dark:text-slate-300 leading-relaxed font-medium">
+                                In Korea, hot soups (guk or tang) are often eaten to relieve fatigue or hangovers. The word '시원하다' (cool/refreshing) is used to describe the satisfying physical sensation of warmth and savory flavor spreading through the body.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Examples / Dialogue bubbles -->
+                    <div class="flex flex-col h-full">
+                        <div class="p-5 rounded-xl bg-white dark:bg-slate-900/60 border border-gray-200/80 dark:border-slate-800/80 flex-1 flex flex-col min-h-[300px]">
+                            <h4 class="text-xs uppercase font-extrabold tracking-widest text-slate-400 dark:text-slate-500 mb-2 flex items-center gap-1.5">
+                                <i class="bi bi-chat-dots-fill text-indigo-500"></i> Real Conversation Example 💬
+                            </h4>
+                            <!-- Situation description -->
+                            <p id="modalSituation" class="text-xs font-semibold text-gray-500 dark:text-slate-400 mb-4 bg-slate-50 dark:bg-slate-800/40 p-2 rounded border border-gray-100 dark:border-slate-800/60">
+                                Eating hot kimchi stew together for lunch.
+                            </p>
+                            
+                            <!-- Dialogue Chat Area -->
+                            <div id="modalExampleContainer" class="space-y-4 flex-1 overflow-y-auto pr-1">
+                                <!-- Chat bubbles dynamically loaded -->
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="px-6 py-4 border-t border-gray-200/60 dark:border-slate-800/80 flex items-center justify-end gap-3 bg-slate-100/40 dark:bg-slate-900/30">
+                <button id="modalCopyBtn" class="flex items-center gap-2 px-4 py-2 text-sm font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 transition-colors">
+                    <i class="bi bi-clipboard-check"></i> Copy Dialogue
+                </button>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-xs sm:text-sm font-semibold shadow-lg shadow-black/20 flex items-center gap-2 border border-slate-800 dark:border-gray-200 opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
+        <i class="bi bi-info-circle-fill text-indigo-400 dark:text-indigo-600"></i>
+        <span>Copied example dialogue to clipboard!</span>
+    </div>
+
+    <!-- Script references -->
+    <script src="app.js"></script>
+    <script>
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+        }
+    </script>
+</body>
+</html>
